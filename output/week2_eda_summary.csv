@@ -1,0 +1,8 @@
+Information,Value
+Total Rows,20000
+Total Columns,8
+Fake News,10056
+Real News,9944
+Bag of Words Features,959
+TF-IDF Features,959
+Embedding Features,50

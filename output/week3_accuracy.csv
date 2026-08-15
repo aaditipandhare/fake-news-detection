@@ -1,0 +1,5 @@
+Model,Accuracy
+KNN,0.49725
+Logistic Regression,0.505
+Random Forest,0.4915
+Neural Network,0.50675
